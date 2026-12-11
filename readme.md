@@ -114,6 +114,7 @@ sloth --set-model gemini-2.5-flash   # switch to a different model
 ```
 
 Available models:
+- `gemini-3.5-flash`
 - `gemini-2.5-flash-lite` *(default)*
 - `gemini-2.5-flash`
 - `gemini-2.5-pro`

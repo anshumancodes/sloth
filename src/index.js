@@ -46,7 +46,7 @@ ${chalk.bold.underline("EXAMPLES")}
   ${chalk.green("sloth")}                       Generate a commit message for staged changes.
   ${chalk.green("sloth --pr")}                  Generate a PR description from last 5 commits.
   ${chalk.green("sloth --pr 10")}               Generate a PR description from last 10 commits.
-  ${chalk.green("sloth --set-model gemini-pro")}
+  ${chalk.green("sloth --set-model gemini-3.5-flash")}
   ${chalk.green("sloth --set-api-key AIza...")}
 `);
   process.exit(0);
